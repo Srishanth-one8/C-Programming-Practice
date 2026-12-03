@@ -379,3 +379,213 @@ int main(){
     printf("Smallest sensor reading = %d",sol);
     return 0;
 }*/
+// Program 18:Find the Largest Sensor Reading.
+/*int FindLargestSensor(int *readings){
+    int largest  = *(readings + 0);
+    for ( int i = 0; i < 10 ; i++){
+        if (*(readings + i) > largest){
+            largest = *(readings + i);
+        }
+    }
+    return largest;
+}
+int main(){
+    int readings[10];
+    int sol;
+    printf("Enter sensor readings:\n");
+    for(int i = 0; i < 10; i++){
+        scanf("%d",&readings[i]);
+    }
+    sol = FindLargestSensor(readings);
+    printf("Largest sensor readings = %d",sol);
+    return 0;
+}*/
+// program 19:Count Zero Sensor Readings.
+/*int CountZeroSensor(int *readings){
+    int zero = 0;
+    int count = 0;
+    for ( int i = 0; i < 10 ; i++){
+        if (*(readings + i) == zero ){
+            count++;
+        }
+    }
+    return count;
+}
+int main(){
+    int readings[10];
+    int sol;
+    printf("Enter sensor readings:\n");
+    for (int i = 0; i < 10 ; i++){
+        scanf("%d",&readings[i]);
+    }
+    sol = CountZeroSensor(readings);
+    printf("Number of Sensor readings equal to zero  = %d",sol);
+    return 0;
+}*/
+// program 20:Sum of Positive Sensor Readings.
+/*int SumPositiveSensor(int *readings){
+    int sum = 0;
+    for (int i = 0 ; i < 10 ; i++){
+        if(*(readings + i) > 0){
+            sum = sum + *(readings + i);
+        }
+    }
+    return sum;
+}
+int main(){
+    int readings[10];
+    int sol;
+    printf("Enter sensor readings:\n");
+    for ( int i = 0; i < 10 ; i++){
+        scanf("%d",&readings[i]);
+    }
+    sol = SumPositiveSensor(readings);
+    printf("Sum of positive Sensor readings = %d",sol);
+    return 0;
+}*/
+// Program 21:Sum of Negative Sensor Readings.
+/*int SumNegativeSensor(int *readings){
+    int sum = 0;
+    for (int i = 0 ; i < 10 ; i++){
+        if(*(readings + i) < 0){
+            sum = sum + *(readings + i);
+        }
+    }
+    return sum;
+}
+int main(){
+    int readings[10];
+    int sol;
+    printf("Enter sensor readings:\n");
+    for ( int i = 0; i < 10 ; i++){
+        scanf("%d",&readings[i]);
+    }
+    sol = SumNegativeSensor(readings);
+    printf("Sum of negative Sensor readings = %d",sol);
+    return 0;
+}*/
+// Program 22:Count Even and Odd Sensor Readings.
+/*void CountEvenOddSensor(int *readings , int *even , int *odd){
+    int count_Even = 0;
+    int count_Odd = 0;
+    for (int i = 0; i < 10 ; i++){
+        if ( *(readings + i) % 2 == 0){
+            count_Even++;
+        }
+        else{
+            count_Odd++;
+        }
+    }
+    *even = count_Even;
+    *odd = count_Odd;
+}
+int main(){
+    int readings[10];
+    int even = 0;
+    int odd = 0 ;
+    printf("Enter sensor readings:\n");
+    for ( int i = 0; i < 10 ; i++){
+        scanf("%d",&readings[i]);
+    }
+    CountEvenOddSensor(readings,&even,&odd);
+    printf("Number of even and odd sensor readings  = %d and %d",even,odd);
+    return 0;
+}*/
+// program 23:Find Second Largest Sensor Reading.
+/*int FindSecondLargestSensor(int *readings){
+    int largest  = *(readings + 0);
+    int second;
+    for ( int i = 0; i < 10 ; i++){
+        if (*(readings + i) > largest){
+            second = largest;
+            largest = *(readings + i);
+        }
+        else if (*(readings + i) > second && *(readings + i) < largest){
+            second = *(readings + i);
+        }
+    }
+    return second;
+}
+int main(){
+    int readings[10];
+    int sol;
+    printf("Enter sensor readings:\n");
+    for(int i = 0; i < 10; i++){
+        scanf("%d",&readings[i]);
+    }
+    sol = FindSecondLargestSensor(readings);
+    printf(" Second Largest sensor readings = %d",sol);
+    return 0;
+}*/
+// Program 24:Find the Second Smallest Sensor Reading.
+/*int FindSecondSmallestSensor(int *readings){
+    int smallest = *(readings + 0);
+    int second = *(readings + 0);
+    for( int i = 1; i < 10 ; i++){
+        if ( *(readings + i) < smallest){
+            second = smallest;
+            smallest = *(readings + i);
+    }
+    else if(*(readings + i) > smallest && *(readings + i) < second ){
+        second = *(readings + i);
+    }
+    }
+    return second;
+}
+int main(){
+    int readings[10];
+    int sol;
+    printf("Enter sensor readings:\n");
+    for(int i = 0; i < 10; i++){
+        scanf("%d",&readings[i]);
+    }
+    sol = FindSecondSmallestSensor(readings);
+    printf(" Second smallest sensor reading = %d",sol);
+    return 0;
+}*/
+//Program 25:Count Duplicate Sensor Readings.
+/*int CountOccurrences(int *readings , int *search){
+    int count = 0;
+    for ( int i = 0; i < 10; i++){
+        if ( *(readings + i) == *search){
+            count++;
+        }
+    }
+    return count;
+}
+int main(){
+    int readings[10];
+    int sol;
+    int search;
+    printf("Enter sensor readings:\n");
+    for(int i = 0; i < 10 ; i++){
+        scanf("%d",&readings[i]);
+    }
+    printf("Enter number to search:");
+    scanf("%d",&search);
+    sol = CountOccurrences(readings,&search);
+    printf("%d appears %d times.",search,sol);
+    return 0;
+}*/
+//Program 26:Reverse an Array of Sensor Readings.
+/*void ReverseArray(int *readings){
+    int temp;
+    for (int i = 0, j = 9 ;i < j; i++,j--){
+        temp = *(readings + i);
+        *(readings + i) = *(readings + j);
+        *(readings + j) = temp;
+    }
+}
+int main(){
+    int readings[10];
+    printf("Enter sensor readings:\n");
+    for(int i = 0; i < 10; i++){
+        scanf("%d",&readings[i]);
+    }
+    ReverseArray(readings);
+    printf("Reversed sensor readings:\n");
+    for (int i = 0; i < 10; i++){
+        printf("%d",readings[i]);
+    }
+    return 0;
+}*/
