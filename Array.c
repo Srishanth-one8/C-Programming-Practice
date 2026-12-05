@@ -85,3 +85,45 @@ int main(){
     printf(" The Largest number = %d",sol);
     return 0;
 }*/
+//Program 5:Write a function to count the number of odd numbers in an arry
+/*int CountOdd(int *odd){
+    int count = 0;
+    for(int i = 0; i < 10; i++){
+        if( *(odd + i) % 2 != 0 ){
+            count++;
+        }
+    }
+    return count;
+}
+int main(){
+    int odd[10];
+    printf("Enter numbers :\n");
+    for(int i = 0; i < 10 ; i++){
+        scanf("%d",&odd[i]);
+    }
+    int sol = CountOdd(odd);
+    printf("Number of odd numbers = %d",sol);
+    return 0;
+}*/
+//Program 6: Write the function to reverse the array.
+/*void Reverse( int *arr){
+    int temp ;
+    for(int i = 0 , j = 4; i<j ; i++ , j--){
+        temp = *(arr + i);
+        *(arr + i) = *(arr + j);
+        *(arr + j) = temp;
+    }
+}
+int main(){
+    int arr[5];
+    printf("Enter function:\n");
+    for(int i = 0; i < 5; i++){
+        scanf("%d",&arr[i]);
+    }
+    Reverse(arr);
+    printf("Reversed array:\n");
+    for(int i = 0; i<5;i++){
+        printf("%d",arr[i]);
+    }
+    return 0;
+}*/
