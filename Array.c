@@ -621,3 +621,68 @@ void LeaderElements(int *arr){
         }
     }
 }
+// Program 22:Find the First Repeating Element.
+/*void FirstRepeatingElements( int *arr);
+int main(){
+    int arr[10];
+    printf("Enter 10 integers:\n");
+    for(int i = 0; i < 10; i++){
+        scanf("%d",&arr[i]);
+    }
+    FirstRepeatingElements(arr);
+    return 0;
+}
+void FirstRepeatingElements(int *arr){
+    int flag = 0;
+    int i = 0;
+    for(; i < 10 ; i++){
+        for(int j = i + 1; j < 10; j++){
+            if ( *(arr + i) == *(arr + j)){
+                flag = 1;
+                break;
+            }
+            
+        }
+        if(flag == 1){
+        printf("First repeating element = %d\n",*(arr + i));
+        break;
+     }
+    }
+    if( flag == 0){
+        printf("No repeating elements");
+    }
+}*/
+// Program 23:Find the First Non-Repeating Element.
+void NoNRepeatingElements( int *arr);
+int main(){
+    int arr[10];
+    printf("Enter 10 integers:\n");
+    for(int i = 0; i < 10; i++){
+        scanf("%d",&arr[i]);
+    }
+    NoNRepeatingElements(arr);
+    return 0;
+}
+void NoNRepeatingElements(int *arr){
+    int count_1 = 1;
+    int flag = 0;
+    int i = 0;
+    for(; i < 10 ; i++){
+        int count = 0;
+        for( int j = 0; j < 10 ; j++){
+            if( *(arr + i) == *(arr + j)){
+                count++;
+            }
+        }
+        if( count == count_1){
+            flag = 1;
+            break;
+        }
+    }
+    if ( flag == 1){
+        printf("Non Repeating Elements: %d",*(arr + i));
+    }
+    else{
+        printf("No Non Repeating Elements");
+    }
+}
